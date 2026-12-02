@@ -26,16 +26,6 @@ flowchart LR
 validates it and syncs the user, and the Activity Service stores the activity and publishes an event.
 The AI Service consumes it, asks Gemini for a recommendation and stores the result.
 
-## Screenshots
-
-### Activities
-
-![FitJSP activities screen](docs/activities.png)
-
-### Recommendations
-
-![FitJSP recommendation screen](docs/recommendation.png)
-
 ## Tech Stack
 
 | Layer | Technology |
